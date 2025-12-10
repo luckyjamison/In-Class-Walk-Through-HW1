@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elara Bloom | Freelance Photographer & Visual Poet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Syne:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #0a3d2e;
+      --deepgreen: #1e4a3a;
+      --teal: #2a9d8f;
+      --terracotta: #e76f51;
+      --gold: #f4a261;
+      --sand: #e9c7a0;
+      --cream: #fdfaf6;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: linear-gradient(to bottom, var(--cream) 0%, #f0ebe2 100%);
+      color: var(--deepgreen);
+      font-family: 'Syne', sans-serif;
+      line-height: 1.8;
+      padding: 60px 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 30px 80px rgba(10, 61, 46, 0.15);
+      position: relative;
+    }
+
+    /* Decorative top border */
+    .container::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 12px;
+      background: repeating-linear-gradient(90deg,
+        var(--terracotta), var(--terracotta) 20px,
+        var(--gold) 20px, var(--gold) 40px,
+        var(--teal) 40px, var(--teal) 60px);
+      z-index: 10;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--forest) 0%, var(--deepgreen) 100%);
+      color: white;
+      text-align: center;
+      padding: 120px 40px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: '✦';
+      position: absolute;
+      font-size: 180px;
+      opacity: 0.07;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 6.5rem;
+      letter-spacing: -3px;
+      margin-bottom: 16px;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      opacity: 0.95;
+      font-weight: 400;
+      letter-spacing: 2px;
+    }
+
+    .section {
+      padding: 80px 90px;
+      position: relative;
+    }
+
+    .section:nth-child(even) {
+      background: #faf6f1;
+    }
+
+    h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3.2rem;
+      color: var(--terracotta);
+      margin-bottom: 30px;
+      position: relative;
+      display: inline-block;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      width: 80px;
+      height: 4px;
+      background: var(--gold);
+      bottom: -12px;
+      left: 0;
+      border-radius: 2px;
+    }
+
+    ul.fancy {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin: 50px 0;
+    }
+
+    ul.fancy li {
+      background: white;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(10, 61, 46, 0.08);
+      border-left: 6px solid var(--teal);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    ul.fancy li:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(10, 61, 46, 0.15);
+    }
+
+    ul.fancy li strong {
+      color: var(--terracotta);
+      font-size: 1.3rem;
+      display: block;
+      margin-bottom: 10px;
+      font-family: 'Syne', sans-serif;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .wiki-card {
+      background: var(--cream);
+      padding: 20px;
+      border-radius: 12px;
+      border: 2px solid var(--sand);
+      transition: all 0.3s ease;
+    }
+
+    .wiki-card:hover {
+      border-color: var(--terracotta);
+      background: white;
+    }
+
+    .wiki-card a {
+      color: var(--forest);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+
+    .wiki-card a:hover {
+      color: var(--terracotta);
+    }
+
+    footer {
+      background: var(--forest);
+      color: #d8d4cc;
+      text-align: center;
+      padding: 60px 40px;
+      font-size: 1.1rem;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>Elara Bloom</h1>
+    <p class="tagline">Freelance Photographer & Visual Poet</p>
+  </header>
+
+  <section class="section">
+    <h2>Services & Magic I Bring</h2>
+    <ul class="fancy">
+      <li><strong>✨ Dreamy Portrait Sessions</strong>Headshots, family, couples, boudoir — natural light or dramatic studio setups.</li>
+      <li><strong>🎉 Full-Day Event Coverage</strong>Weddings, elopements, birthdays, corporate gatherings — no moment missed.</li>
+      <li><strong>🛍 Brand & Product Photography</strong>Scroll-stopping content for shops, makers, and influencers.</li>
+      <li><strong>🌿 Lifestyle & Travel Stories</strong>Authentic, sun-soaked editorials that feel like a love letter to life.</li>
+      <li><strong>🖼 Fine-Art Prints</strong>Limited-edition, museum-grade prints signed and numbered.</li>
+      <li><strong>🎨 Advanced Retouching</strong>Skin, color, surreal composites — whatever your vision demands.</li>
+      <li><strong>🚀 Fast & Flexible Delivery</strong>Sneak peeks in 24h, full galleries in 1–3 weeks, full copyright options.</li>
+      <li><strong>💎 Bespoke Packages</strong>From mini-sessions to multi-day adventures — built just for you.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Curious About the Craft?</h2>
+    <p class="lead" style="font-size:1.3rem; max-width:800px; margin-bottom:40px;">
+      Dive deeper into the art and science that fuels what I do:
+    </p>
+
+    <div class="links-grid">
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/Photography" target="_blank">Photography – The big picture</a></div>
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/Portrait_photography" target="_blank">Portrait Photography</a></div>
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/Wedding_photography" target="_blank">Wedding Photography</a></div>
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/Commercial_photography" target="_blank">Commercial & Product Photography</a></div>
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/Composition_(visual_arts)" target="_blank">Composition in Visual Arts</a></div>
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/Light_painting" target="_blank">Light Painting & Creative Lighting</a></div>
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/Color_grading" target="_blank">Color Grading & Mood</a></div>
+      <div class="wiki-card"><a href="https://en.wikipedia.org/wiki/History_of_photography" target="_blank">History of Photography</a></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Elara Bloom – Capturing the beauty you feel but can’t always say.<br>
+    Handcrafted with love, caffeine, and a little bit of film-era nostalgia.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
